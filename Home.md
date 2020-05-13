@@ -4,7 +4,7 @@ Well, this is a failed experiment.  I was hoping to use github to create a publi
 
 For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling & Sample Libraries](https://www.kvraudio.com/forum/viewforum.php?f=42)
 
-## Quality Free Sampled Instrument Sites
+## Sites for Free, High Quality SFZ Instruments
 
 These are sites with multiple free, high-quality SFZ instruments.
 

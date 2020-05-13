@@ -1,6 +1,6 @@
 Welcome to the sfzwiki wiki, collecting quality SFZ instruments, tools, and tips.
 
-Well, this is a failed experiment.  I was hoping to use github to create a public Wiki, but only editors I permit can edit.  So, for now, it's my personal SFZ knowledgebase.  Enjoy.
+Well, this is a failed experiment.  I was hoping to use github to create a public Wiki, but the public can't edit.  So, for now, it's my personal SFZ knowledgebase.  Enjoy.
 
 For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling & Sample Libraries](https://www.kvraudio.com/forum/viewforum.php?f=42)
 

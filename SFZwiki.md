@@ -1,4 +1,4 @@
-Welcome to the sfzwiki wiki, collecting quality SFZ instruments, tools, and tips.
+Welcome to the sfzwiki, collecting quality SFZ instruments, tools, and tips.
 
 This is an experiment; let's see how well it works.  If you want to edit this wiki, all you need is a (free) GitHub account.
 

@@ -23,3 +23,6 @@ I'm starting with a list but eventually we may have a page per player with more 
 
 ## Commercial Sample Players that support SFZ format
 * Kontakt
+
+## Tools for building and/or editing SFZ sample sets
+* [Extreme Sample Converter](extranslator.com)] Translates between many formats, supports editing of sample set parameters, and has an excellent looping tool.  (It supports auto-looping, but I don't find that useful due to the cross-fade.  But it has a simple but effective graphical tool that really helps visual prediction of potential loop points.)

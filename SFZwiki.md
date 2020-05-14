@@ -2,6 +2,10 @@ Welcome to the sfzwiki, collecting quality SFZ instruments, tools, and tips.
 
 This is an experiment; let's see how well it works.  If you want to edit this wiki, all you need is a (free) GitHub account.
 
+## Huh?
+
+SFZ is a format for sampled instruments, which allows a computer program to emulate an instrument or collection of sound effects, using MIDI input (from a digital audio workstation or MIDI keyboard, for example.)
+
 For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling & Sample Libraries](https://www.kvraudio.com/forum/viewforum.php?f=42)
 
 ## Info about SFZ

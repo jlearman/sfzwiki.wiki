@@ -8,7 +8,7 @@ For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling 
 
 These are sites with multiple free, high-quality SFZ instruments.
 
-* https://github.com/sfzinstruments - thanks to @redtide for creating this!
+* https://github.com/sfzinstruments - thanks to [redtide](https://github.com/redtide) for creating this!
 * https://www.decentsamples.com/
 * https://www.pianobook.co.uk/
 

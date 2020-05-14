@@ -4,6 +4,9 @@ This is an experiment; let's see how well it works.  If you want to edit this wi
 
 For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling & Sample Libraries](https://www.kvraudio.com/forum/viewforum.php?f=42)
 
+## Info about SFZ
+* https://sfzformat.com/ - SFZ control file format details, SFZ instruments, players, and tools
+
 ## Sites for Free, High Quality SFZ Instruments
 
 These are sites with multiple free, high-quality SFZ instruments.

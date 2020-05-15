@@ -2,7 +2,9 @@ Welcome to the sfzwiki, collecting quality SFZ instruments, tools, and tips.
 
 This is an experiment; let's see how well it works.  If you want to edit this wiki, all you need is a (free) GitHub account.
 
-## Huh?
+I'd particularly like to see people create their own pages on this wiki, like my example at the bottom, collecting their favorites.  We can also have how-to pages or FAQs.  If you create one, just follow my format.
+
+## What's SFZ?
 
 SFZ is a format for sampled instruments.  This allows a computer program to emulate an instrument or manage a collection of sound effects, that can be played using MIDI input (from a digital audio workstation or MIDI keyboard, for example.)
 
@@ -39,3 +41,6 @@ For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling 
 ## Links
 
 * [Best Free VST Instruments](https://docs.google.com/spreadsheets/d/1wr0RjPfQvD_VrIivi4U4tsnqMdL78sWOaDUI2Z95R9U/edit?fbclid=IwAR0kYx1beHyIUXJycSD2HwfJbxBPEKclZvDtJ2srLWEd7NfKngK11kHJISo#gid=0) - Lists of free VSTi instruments, including sample sets in various formats
+
+## Individual Favorites
+* Jeff Learman's Favorites

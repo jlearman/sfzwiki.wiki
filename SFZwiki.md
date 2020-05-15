@@ -36,6 +36,6 @@ I'm starting with a list but eventually we may have a page per player with more 
 
 For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling & Sample Libraries](https://www.kvraudio.com/forum/viewforum.php?f=42)
 
-## 
+## Links
 
 * [Best Free VST Instruments](https://docs.google.com/spreadsheets/d/1wr0RjPfQvD_VrIivi4U4tsnqMdL78sWOaDUI2Z95R9U/edit?fbclid=IwAR0kYx1beHyIUXJycSD2HwfJbxBPEKclZvDtJ2srLWEd7NfKngK11kHJISo#gid=0) - Lists of free VSTi instruments, including sample sets in various formats

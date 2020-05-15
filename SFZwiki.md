@@ -2,7 +2,7 @@ Welcome to the sfzwiki, collecting quality SFZ instruments, tools, and tips.
 
 This is an experiment; let's see how well it works.  If you want to edit this wiki, all you need is a (free) GitHub account.  As the site grows I will reorganize to put topics below on their own pages or sets of pages.
 
-I'd particularly like to see people create their own pages on this wiki, like my example at the bottom, collecting their favorites.  We can also have how-to pages or FAQs.  If you create one, just follow my format.
+I'd particularly like to see people create their own pages on this wiki, like my example at the bottom, collecting their favorites.  If you create one, just follow my format.  We can also have how-to pages or FAQs.
 
 ## What's SFZ?
 

@@ -4,9 +4,7 @@ This is an experiment; let's see how well it works.  If you want to edit this wi
 
 ## Huh?
 
-SFZ is a format for sampled instruments, which allows a computer program to emulate an instrument or collection of sound effects, using MIDI input (from a digital audio workstation or MIDI keyboard, for example.)
-
-For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling & Sample Libraries](https://www.kvraudio.com/forum/viewforum.php?f=42)
+SFZ is a format for sampled instruments, which allows a computer program to emulate an instrument or manage a collection of sound effects, that can be played using MIDI input (from a digital audio workstation or MIDI keyboard, for example.)
 
 ## Info about SFZ
 * https://sfzformat.com/ - SFZ control file format details, SFZ instruments, players, and tools
@@ -33,3 +31,8 @@ I'm starting with a list but eventually we may have a page per player with more 
 
 ## Tools for building and/or editing SFZ sample sets
 * [Extreme Sample Converter](extranslator.com) Translates between many formats, supports editing of sample set parameters, and has an excellent looping tool.  (It supports auto-looping, but I don't find that useful due to the cross-fade.  But it has a simple but effective graphical tool that really helps visual prediction of potential loop points.)
+
+## Discussions
+
+For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling & Sample Libraries](https://www.kvraudio.com/forum/viewforum.php?f=42)
+

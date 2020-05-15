@@ -43,4 +43,4 @@ For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling 
 * [Best Free VST Instruments](https://docs.google.com/spreadsheets/d/1wr0RjPfQvD_VrIivi4U4tsnqMdL78sWOaDUI2Z95R9U/edit?fbclid=IwAR0kYx1beHyIUXJycSD2HwfJbxBPEKclZvDtJ2srLWEd7NfKngK11kHJISo#gid=0) - Lists of free VSTi instruments, including sample sets in various formats
 
 ## Individual Favorites
-* [Jeff Learman's Favorites](https://github.com/jlearman/sfzwiki/wiki/jlearman's-Favorites)
+* [jearman's Favorites](https://github.com/jlearman/sfzwiki/wiki/jlearman's-Favorites)

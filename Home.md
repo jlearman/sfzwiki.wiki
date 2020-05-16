@@ -1,1 +1,1 @@
-Welcome to the sfzwiki wiki!
+Find the wiki [HERE](https://github.com/jlearman/sfzwiki/wiki/SFZwiki)

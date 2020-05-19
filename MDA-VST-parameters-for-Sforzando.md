@@ -2,8 +2,8 @@ Several MDA VST plugins are built into Sforzando, and you can control
 these in your .sfz file.
 
     // MDA VST parameters
-    // Note: this list was compiled by inspecting modern DLLs;
-    // the Sforzando code may use earlier versions.
+    // Note: this list was compiled by inspecting currently available
+    // DLLs; the Sforzando code may use earlier versions.
 
     // Don't just #include this whole file.  Chop it into bits and
     // use only the bits you need.  Pulling in FX you don't

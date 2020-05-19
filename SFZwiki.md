@@ -44,7 +44,7 @@ For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling 
 * [Piano.VI.Software.draft3.xlsx](https://drive.google.com/file/d/12GpACPVwgdyjVUGc47-dQxRNfDcFK4HL/view?ths=true) - Comprehensive list of piano VSTs, including sample sets in various formats
 
 ## Tips & Techniques
-* [MDA VST parameters for Sforzando](https://github.com/jlearman/sfzwiki/wiki/jlearman's-Favorites)
+* [MDA VST parameters for Sforzando](https://github.com/jlearman/sfzwiki/wiki/MDA-VST-parameters-for-Sforzando)
 
 ## Individual Favorites
 * [jearman's Favorites](https://github.com/jlearman/sfzwiki/wiki/jlearman's-Favorites)

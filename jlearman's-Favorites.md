@@ -2,7 +2,7 @@ These are my favorites.  I'm [jlearman](https://github.com/jlearman) on GitHub a
 
 ## SFZ Instruments
 ### Pianos
-* [Salamander Grand](https://github.com/sfzinstruments/SalamanderGrandPiano) I plan to process the samples and remove the latency, which I find averages about 10 msec and goes up to 30 msec or more.
+* [Salamander Grand](https://github.com/sfzinstruments/SalamanderGrandPiano) I plan to post processed samples with the latency removed.  I found that it averages about 15 msec and goes up to 55 msec.
 
 ### Electric Pianos
 * [jRhodes3c](https://github.com/jlearman/sfz-jRhodes3c-looped) A personalized sample set from my Rhodes the way I often used it, EQ'd to emphasize the bell quality, and with a subtle stereo imaging effect baked into the samples (in mid-side format so it cancels in mono.)  Note that I will be moving this to https://github.com/sfzinstruments/ , and I will also be releasing a version with full-length samples.

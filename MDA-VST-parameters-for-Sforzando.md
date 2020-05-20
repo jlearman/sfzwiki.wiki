@@ -1,4 +1,4 @@
-On **Windows**, several MDA VST plugins are built into Sforzando/Aria, and you can control
+Several MDA VST plugins are built into Sforzando/Aria, and you can control
 these in your .sfz file.
 
     // MDA VST parameters

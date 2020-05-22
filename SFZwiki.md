@@ -48,4 +48,4 @@ For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling 
 * [MDA VST parameters for Sforzando](https://github.com/jlearman/sfzwiki/wiki/Tip:-MDA-VST-parameters-for-Sforzando)
 
 ## Individual Favorites
-* [jearman's Favorites](https://github.com/jlearman/sfzwiki/wiki/jlearman's-Favorites)
+* [jearman's Favorites](https://github.com/jlearman/sfzwiki/wiki/Favorites:-jlearman)

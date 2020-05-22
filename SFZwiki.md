@@ -6,7 +6,7 @@ I'd particularly like to see people create their own pages on this wiki, like my
 
 ## What's SFZ?
 
-SFZ is a format for sampled instruments.  This allows a computer program to emulate an instrument or manage a collection of sound effects, that can be played using MIDI input (from a digital audio workstation or MIDI keyboard, for example.)
+SFZ is a format for sampled instruments.  This allows a computer program to emulate an instrument or manage a collection of sound effects, that can be played using MIDI input (from a digital audio workstation or MIDI keyboard, for example.)  SFZ sample sets can be played by standalone players, or as players that are plugins in Digital Audio Workstations, or "live host" programs like Cantabile.
 
 ## Info about SFZ
 * https://sfzformat.com/ - SFZ control file format details, SFZ instruments, players, and tools

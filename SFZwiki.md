@@ -21,15 +21,19 @@ These are sites with multiple free, high-quality SFZ instruments.
 
 ## SFZ Players
 
+First, see https://sfzformat.com/software/players/ for the master list.
+
 I'm starting with a list but eventually we may have a page per player with more details, pros & cons, etc.
 
 * [Plogue Sforzando](https://www.plogue.com/products/sforzando.html) VSTi and standalone player, with built-in MDA effects and a nice control panel.  Supports only one SFZ file per instance, but of course you can create an SFZ file that contains multiple instruments on different MIDI programs.  To have different instruments on different MIDI channels I believe you need multiple instances (one per MIDI channel, and you have to filter the MIDI channels in your host, for the VSTi.)  This is a player only.
-* [linuxsampler](https://www.linuxsampler.org/) for folks running Linux
 * sfz.exe and sfz.dll - These were the original SFZ players from RCSAudio, which was purchased by Cakewalk.  Cakewalk provided these for free, but they're no longer on their website.  Single channel, single SFZ file, limited FX and controls.
 * sfz+.exe and sfz+.dll -- These were enhanced versions of sfz.*, supporting multiple SFZ files and a number of performance controls.  They were free but are no longer available at Cakewalk site.
 
 ## Commercial Sample Players that support SFZ format
-* Kontakt
+
+First, see https://sfzformat.com/software/players/ for the master list.
+
+Kontakt is missing from that list, though it allegedly does support SFZ import.  The free version from Kontakt Start does not.
 
 ## Tools for building and/or editing SFZ sample sets
 * [Extreme Sample Converter](extranslator.com) Translates between many formats, supports editing of sample set parameters, and has an excellent looping tool.  (It supports auto-looping, but I don't find that useful due to the cross-fade.  But it has a simple but effective graphical tool that really helps visual prediction of potential loop points.)

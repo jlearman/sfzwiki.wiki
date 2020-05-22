@@ -26,8 +26,8 @@ First, see https://sfzformat.com/software/players/ for the master list.
 I'm starting with a list but eventually we may have a page per player with more details, pros & cons, etc.
 
 * [Plogue Sforzando](https://www.plogue.com/products/sforzando.html) VSTi and standalone player, with built-in MDA effects and a nice control panel.  Supports only one SFZ file per instance, but of course you can create an SFZ file that contains multiple instruments on different MIDI programs.  To have different instruments on different MIDI channels I believe you need multiple instances (one per MIDI channel, and you have to filter the MIDI channels in your host, for the VSTi.)  This is a player only.
-* sfz.exe and sfz.dll - These were the original SFZ players from RCSAudio, which was purchased by Cakewalk.  Cakewalk provided these for free, but they're no longer on their website.  Single channel, single SFZ file, limited FX and controls.
-* sfz+.exe and sfz+.dll -- These were enhanced versions of sfz.*, supporting multiple SFZ files and a number of performance controls.  They were free but are no longer available at Cakewalk site.
+* sfz.exe and sfz.dll - These were the original SFZ players from RGCAudio, which was purchased by Cakewalk.  Cakewalk provided these for free, but they're no longer on their website.  Single channel, single SFZ (or SF2) file, limited FX and controls.
+* sfz+.exe and sfz+.dll -- These were enhanced versions of sfz.*, supporting multiple SFZ/SF2 files and a number of performance controls.  They were free but are no longer available at Cakewalk site.
 
 ## Commercial Sample Players that support SFZ format
 

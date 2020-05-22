@@ -45,7 +45,7 @@ For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling 
 * [https://www.solonoidstudio.com/recommended-libraries.html](Solenoid Studio Recommended Libraries) - A list of high quality commercial sample sets for Kontakt, from a very good score composer.  Not SFZ, but heck.
 
 ## Tips & Techniques
-* [MDA VST parameters for Sforzando](https://github.com/jlearman/sfzwiki/wiki/MDA-VST-parameters-for-Sforzando)
+* [MDA VST parameters for Sforzando](https://github.com/jlearman/sfzwiki/wiki/Tip:-MDA-VST-parameters-for-Sforzando)
 
 ## Individual Favorites
 * [jearman's Favorites](https://github.com/jlearman/sfzwiki/wiki/jlearman's-Favorites)

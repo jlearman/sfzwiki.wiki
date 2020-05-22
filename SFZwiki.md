@@ -42,6 +42,7 @@ For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling 
 
 * [Best Free VST Instruments](https://docs.google.com/spreadsheets/d/1wr0RjPfQvD_VrIivi4U4tsnqMdL78sWOaDUI2Z95R9U/edit?fbclid=IwAR0kYx1beHyIUXJycSD2HwfJbxBPEKclZvDtJ2srLWEd7NfKngK11kHJISo#gid=0) - Lists of free VSTi instruments, including sample sets in various formats
 * [Piano.VI.Software.draft3.xlsx](https://drive.google.com/file/d/12GpACPVwgdyjVUGc47-dQxRNfDcFK4HL/view?ths=true) - Comprehensive list of piano VSTs, including sample sets in various formats
+* [https://www.solonoidstudio.com/recommended-libraries.html](Solenoid Studio Recommended Libraries) - A list of high quality sample sets for Kontakt, from a very good score composer.
 
 ## Tips & Techniques
 * [MDA VST parameters for Sforzando](https://github.com/jlearman/sfzwiki/wiki/MDA-VST-parameters-for-Sforzando)

@@ -54,8 +54,8 @@ these in your .sfz file.
     <effect> param_offset=350 type=com.mda.Bandisto
     <control>
       label_cc350=mda-bandisto-listen	// low / mid / hi / output
-      label_cc351=mda-bandisto-L-M	// 87 - 1020 Hz
-      label_cc352=mda-bandisto-M-H	// 111 - 19606 Hz
+      label_cc351=mda-bandisto-L-M		// 87 - 1020 Hz
+      label_cc352=mda-bandisto-M-H		// 111 - 19606 Hz
       label_cc353=mda-bandisto-L-dist	// 0 - 60 dB
       label_cc354=mda-bandisto-M-dist	// 0 - 60 dB
       label_cc355=mda-bandisto-H-dist	// 0 - 60 dB
@@ -64,12 +64,12 @@ these in your .sfz file.
 
     <effect> param_offset=370 type=com.mda.DubDelay
     <control>
-      label_cc370=mda-dubdly-delay	// 0 - 742 ms
+      label_cc370=mda-dubdly-delay		// 0 - 742 ms
       label_cc370=mda-dubdly-feedback	// -110 - 110 Sat<>Lim
       label_cc370=mda-dubdly-fb-tone	// -100 - 100 Lo<>Hi
       label_cc370=mda-dubdly-lfo-depth	// %
       label_cc370=mda-dubdly-lfo-rate	// 100 - 0.1 sec
-      label_cc370=mda-dubdly-mix	// %
+      label_cc370=mda-dubdly-mix		// %
 
     <effect> param_offset=380 type=com.mda.Detune
     <control>
@@ -80,7 +80,7 @@ these in your .sfz file.
 
     <effect> param_offset=390 type=com.mda.Dither
     <control>
-      label_cc390=mda-dither-wordlen	        // 8 - 24 bits
+      label_cc390=mda-dither-wordlen	// 8 - 24 bits
       label_cc390=mda-dither-dither		// OFF / TRI / HP-TRI / N.SHAPE 
       label_cc390=mda-dither-amp		// 0 - 4 lsb (continuous)
       label_cc390=mda-dither-dctrim		// -2 - 2 lsb (continuous)
@@ -97,25 +97,25 @@ these in your .sfz file.
     <effect> param_offset=410 type=com.mda.Degrade
     <control>
       label_cc410=mda-degrade-headroom	// -30 - 0 dB
-      label_cc410=mda-degrade-quant	// 4 - 16 bits
-      label_cc410=mda-degrade-rate	// 4410 - 44100 - 4410 S<>S&H
+      label_cc410=mda-degrade-quant		// 4 - 16 bits
+      label_cc410=mda-degrade-rate		// 4410 - 44100 - 4410 S<>S&H
       label_cc410=mda-degrade-postfilt	// 200 - 20000 Hz
       label_cc410=mda-degrade-nonlin	// 100 - 0 - 100 Odd<>Even
       label_cc410=mda-degrade-output	// -20 - 20 (dB probably)
 
     <effect> param_offset=420 type=com.mda.SubSynth
     <control>
-      label_cc420=mda-subsynth-type	// distort/divide/invert/key-osc
+      label_cc420=mda-subsynth-type		// distort/divide/invert/key-osc
       label_cc420=mda-subsynth-level	// %
-      label_cc420=mda-subsynth-tune	// 10-320 Hz
+      label_cc420=mda-subsynth-tune		// 10-320 Hz
       label_cc420=mda-subsynth-drymix	// %
       label_cc420=mda-subsynth-thresh	// -60 - 0 dB
       label_cc420=mda-subsynth-release	// 1 - 1569 ms
 
     <effect> param_offset=430 type=com.mda.RezFilter
     <control>
-      label_cc430=mda-resfilt-freq	// %
-      label_cc430=mda-resfilt-res	// %
+      label_cc430=mda-resfilt-freq		// %
+      label_cc430=mda-resfilt-res		// %
       label_cc430=mda-resfilt-output	// -20 - 20 dB
       label_cc430=mda-resfilt-envvcf	// %
       label_cc430=mda-resfilt-attack	// 0.004155 - 160.8 ms

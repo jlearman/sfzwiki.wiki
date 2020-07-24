@@ -54,4 +54,4 @@ For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling 
 
 ## Individual Favorites
 * [jearman's Favorites](https://github.com/jlearman/sfzwiki/wiki/Favorites:-jlearman)
-* [IsaakCode's Favorites](https://github.com/IsaakCode/freeaudio/blob/master/best_free_samples.md)
+* [IsaakCode's Favorites](https://github.com/IsaakCode/freeaudio/blob/master/best_free_samples.md) -- seriously: check this out

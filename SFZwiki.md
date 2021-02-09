@@ -43,6 +43,8 @@ Kontakt is missing from that list, though it allegedly does support SFZ import. 
 
 For discussions, see http://kvraudio.com forums, especially [Samplers, Sampling & Sample Libraries](https://www.kvraudio.com/forum/viewforum.php?f=42)
 
+If you have any questions about this Wiki or want to comment on info you find here, you can use the *Discussions* link at the top of this page.  But if you want to engage a big audience for a more general question, use the KVR forum.
+
 ## Links
 
 * [Best Free VST Instruments](https://docs.google.com/spreadsheets/d/1wr0RjPfQvD_VrIivi4U4tsnqMdL78sWOaDUI2Z95R9U/edit?fbclid=IwAR0kYx1beHyIUXJycSD2HwfJbxBPEKclZvDtJ2srLWEd7NfKngK11kHJISo#gid=0) - Lists of free VSTi instruments, including sample sets in various formats

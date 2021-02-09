@@ -27,6 +27,7 @@ First, see https://sfzformat.com/software/players/ for the master list.
 I'm starting with a list but eventually we may have a page per player with more details, pros & cons, etc.
 
 * [Plogue Sforzando](https://www.plogue.com/products/sforzando.html) VSTi and standalone player, with built-in MDA effects and a nice control panel.  Supports only one SFZ file per instance, but of course you can create an SFZ file that contains multiple instruments on different MIDI programs.  To have different instruments on different MIDI channels I believe you need multiple instances (one per MIDI channel, and you have to filter the MIDI channels in your host, for the VSTi.)  This is a player only.
+* [sfizz](https://sfz.tools/sfizz/) is the new kid on the block, an open-source SFZ engine/player in active development, for Linux, Windows, and MacOS.  Find out more about it [on this KVR forum discussion](https://www.kvraudio.com/forum/viewtopic.php?f=42&t=560082&sid=758a2810b0ad7eab6be353cae6f6d697) .  Download it [here](https://github.com/sfztools/sfizz/releases/tag/0.5.1)
 * sfz.exe and sfz.dll - These were the original SFZ players from RGCAudio, which was purchased by Cakewalk.  Cakewalk provided these for free, but they're no longer on their website.  Single channel, single SFZ (or SF2) file, limited FX and controls.
 * sfz+.exe and sfz+.dll -- These were enhanced versions of sfz.*, supporting multiple SFZ/SF2 files and a number of performance controls.  They were free but are no longer available at Cakewalk site.
 

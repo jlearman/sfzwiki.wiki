@@ -19,6 +19,7 @@ These are sites with multiple free, high-quality SFZ instruments.
 * https://www.decentsamples.com/
 * https://www.pianobook.co.uk/
 * https://github.com/IsaakCode/freeaudio/blob/master/best_free_samples.md - a GREAT list of free sample sets
+* https://www.hilbricht.net/foss-sampled-instruments.html - curated list of high-quality, free open-source sample sets
 
 ## SFZ Players
 

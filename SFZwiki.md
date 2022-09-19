@@ -16,6 +16,7 @@ SFZ is a format for sampled instruments.  This allows a computer program to emul
 These are sites with multiple free, high-quality SFZ instruments.
 
 * https://github.com/sfzinstruments - thanks to [redtide](https://github.com/redtide) for creating this!
+  * https://sfzinstruments.github.io/ - human-readable version of the github repos
 * https://www.decentsamples.com/
 * https://www.pianobook.co.uk/
 * https://github.com/IsaakCode/freeaudio/blob/master/best_free_samples.md - a GREAT list of free sample sets
